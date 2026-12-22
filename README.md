@@ -1,7 +1,3 @@
 <p align="center">
-  <img src="header.gif" alt="funktion" width="100%">
-</p>
-
-<p align="center">
-  <img src="willow.gif" alt="A willow swaying by a moonlit pond, drawn in ASCII" width="100%">
+  <img src="abyss.gif" alt="A container ship named FUNKTION sailing past a setting sun, drawn entirely in animated ASCII characters" width="100%">
 </p>
